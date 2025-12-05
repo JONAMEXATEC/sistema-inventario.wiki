@@ -20,4 +20,4 @@ Welcome to the sistema-inventario wiki!
 ![Casos-de-Uso-Sistema](https://github.com/user-attachments/assets/67422e56-9436-4c14-a29e-bd54d91fb6f1)
 
 
-+Detalles de instalación avanzada
++Detalles de instalación avanzada  
